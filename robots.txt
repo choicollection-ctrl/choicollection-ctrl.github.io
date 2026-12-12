@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://choicollection-ctrl.github.io/sitemap.xml

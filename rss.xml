@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>월성유통 — 수도권 닭고기·계란 도매</title>
+    <link>https://choicollection-ctrl.github.io/</link>
+    <description>1977년 광명 '월성닭집'에서 시작한 수도권 닭고기·계란 도매 업체 월성유통의 홈페이지 소식과 안내입니다. 생닭·절단닭·닭다리살·삼계닭·계란을 광명 본사와 김포 고촌 가공·물류센터에서 공급합니다.</description>
+    <language>ko-KR</language>
+    <copyright>© 2026 (주)월성유통</copyright>
+    <managingEditor>010-5574-5908</managingEditor>
+    <webMaster>010-5574-5908</webMaster>
+    <lastBuildDate>Sat, 12 Dec 2026 20:40:00 +0900</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+    <generator>월성유통 홈페이지</generator>
+    <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://choicollection-ctrl.github.io/assets/og-cover.jpg</url>
+      <title>월성유통 — 수도권 닭고기·계란 도매</title>
+      <link>https://choicollection-ctrl.github.io/</link>
+      <width>1200</width>
+      <height>630</height>
+    </image>
+
+    <item>
+      <title>회사소개 — 1977년 광명 '월성닭집'에서 이어온 업력</title>
+      <link>https://choicollection-ctrl.github.io/#about</link>
+      <guid isPermaLink="false">wolseong-home-about</guid>
+      <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+      <category>회사소개</category>
+      <description>월성유통은 1977년 경기도 광명시의 작은 닭집 '월성닭집'에서 시작했습니다. 지금은 광명에 본사를 두고 김포 고촌에서 (주)은혜축산 닭고기 가공·제조공장과 K푸드 물류창고를 함께 운영하며, 생닭과 절단육, 삼계닭·영계·백세미, 국내산·수입 닭정육, 계란까지 수도권 업소에 한 창구에서 공급합니다.</description>
+    </item>
+
+    <item>
+      <title>취급 품목 — 생닭·절단닭·닭다리살·삼계닭·계란</title>
+      <link>https://choicollection-ctrl.github.io/#products</link>
+      <guid isPermaLink="false">wolseong-home-products</guid>
+      <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+      <category>취급품목</category>
+      <description>육계 생닭 9·10·11호, 절단닭·닭도리육, 국내산 닭다리살, 브라질산 닭정육, 삼계닭·영계·백세미, 토종닭, 계란·특란을 취급합니다. 메뉴와 사용량에 맞춰 규격과 포장 단위를 함께 상담해 드리며, 호수와 중량을 확인해 발주하실 수 있습니다.</description>
+    </item>
+
+    <item>
+      <title>주력 브랜드 — 하림·올품·한강식품·참프레·마니커·사조</title>
+      <link>https://choicollection-ctrl.github.io/#brands</link>
+      <guid isPermaLink="false">wolseong-home-brands</guid>
+      <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+      <category>브랜드</category>
+      <description>하림, 올품, 한강식품, 참프레, 마니커, 사조 등 주요 닭고기 브랜드를 취급합니다. 브랜드와 규격은 입고 상황과 시세에 따라 달라질 수 있으니 발주 전에 확인해 주세요.</description>
+    </item>
+
+    <item>
+      <title>월성유통이 다른 이유 — 업력·가공·콜드체인·업소 맞춤</title>
+      <link>https://choicollection-ctrl.github.io/#why</link>
+      <guid isPermaLink="false">wolseong-home-why</guid>
+      <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+      <category>강점</category>
+      <description>1977년부터 이어온 업력, 김포 고촌 가공공장과 물류창고를 함께 운영하는 가공·물류 일원화, 신선을 지키는 콜드체인, 그리고 업소 규모와 메뉴에 맞춘 상담까지. 주방에서 바로 쓰는 단위와 규격으로 공급합니다.</description>
+    </item>
+
+    <item>
+      <title>닭고기 도매 이야기 — 월성유통이 직접 쓰는 블로그</title>
+      <link>https://choicollection-ctrl.github.io/#blog</link>
+      <guid isPermaLink="false">wolseong-home-blog</guid>
+      <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+      <category>블로그</category>
+      <description>업소용 닭고기 규격·절단·브랜드·원가 이야기를 네이버 블로그, 티스토리, 구글 블로거에 직접 씁니다. 현장에서 겪은 발주와 보관, 메뉴별 규격 선택 같은 실무 이야기를 확인하실 수 있습니다.</description>
+    </item>
+
+    <item>
+      <title>납품·도매 문의 — 전화 010-5574-5908</title>
+      <link>https://choicollection-ctrl.github.io/#contact</link>
+      <guid isPermaLink="false">wolseong-home-contact</guid>
+      <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
+      <category>문의</category>
+      <description>업소용 닭고기·계란 납품 상담은 전화 010-5574-5908로 문의해 주세요. 광명 본사와 김포 고촌 가공·제조공장, K푸드 물류창고에서 수도권 일대에 공급합니다.</description>
+    </item>
+  </channel>
+</rss>
