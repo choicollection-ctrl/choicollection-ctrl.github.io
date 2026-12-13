@@ -634,7 +634,7 @@ section[id]{scroll-margin-top:92px}
 .news__feature:hover .news__go span{transform:translateX(4px)}
 .news__foot{
   margin-top:24px;display:flex;align-items:flex-start;gap:12px;
-  font-size:12.5px;color:var(--muted-light);line-height:1.75;
+  font-size:12.5px;color:var(--muted);line-height:1.75;
 }
 .news__foot::before{content:"";width:26px;height:1px;background:var(--line);flex:none;margin-top:.7em}
 
@@ -761,7 +761,7 @@ section[id]{scroll-margin-top:92px}
 .post-note p+p{margin-top:10px}
 
 .post-check{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
-.post-check__head{
+.post-check__head, .post-body .post-check__head{
   padding:14px 20px;background:var(--charcoal);color:#FFF9F0;
   font-size:12.5px;font-weight:700;letter-spacing:.08em;
 }
