@@ -711,6 +711,7 @@ section[id]{scroll-margin-top:92px}
   border-top:1px solid var(--line);
 }
 .post-body h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.post-body h2[id]{scroll-margin-top:104px}
 .post-body h2 .num{
   display:block;font-family:var(--sans);font-size:11.5px;font-weight:700;
   letter-spacing:.22em;color:var(--red);margin-bottom:10px;
@@ -830,6 +831,7 @@ section[id]{scroll-margin-top:92px}
   .post-cover img{aspect-ratio:4/3}
   .post-table th,.post-table td{padding:10px 12px}
   .post-meta{gap:6px 14px}
+  .post-body h2[id]{scroll-margin-top:88px}
   .post-cta{border-radius:14px}
   .post-nav{flex-direction:column;align-items:stretch}
   .post-nav a{justify-content:center}
