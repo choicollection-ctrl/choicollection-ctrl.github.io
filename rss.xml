@@ -8,7 +8,7 @@
     <copyright>© 2026 (주)월성유통</copyright>
     <managingEditor>010-5574-5908</managingEditor>
     <webMaster>010-5574-5908</webMaster>
-    <lastBuildDate>Mon, 14 Dec 2026 10:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:40:00 +0900</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
     <generator>월성유통 홈페이지</generator>
     <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,15 @@
       <width>1200</width>
       <height>630</height>
     </image>
+
+    <item>
+      <title>계란 도매, 등급(2XL·XL·L·M·S)과 한 판·박스 발주, 식당 보관 관리</title>
+      <link>https://choicollection-ctrl.github.io/posts/2026-12-15-egg-wholesale-guide.html</link>
+      <guid isPermaLink="true">https://choicollection-ctrl.github.io/posts/2026-12-15-egg-wholesale-guide.html</guid>
+      <pubDate>Tue, 15 Dec 2026 10:40:00 +0900</pubDate>
+      <category>계란 도매 가이드</category>
+      <description>같은 ‘한 판 30구’라도 중량 등급(2XL·XL·L·M·S)에 따라 무게가 1,320g에서 2,040g 넘게까지 벌어집니다. 등급별 기준과 한 판 중량, 개당 원가 계산, 메뉴별 규격 선택, 난각 10자리 읽는 법, 세척란 냉장 0~10℃·뾰족한 쪽 아래 보관과 결로 주의까지 월성유통 현장 기준으로 정리했습니다.</description>
+    </item>
 
     <item>
       <title>닭발·무뼈닭발·근위·염통·닭목살, 업소용 닭 부산물 도매 규격과 손질·보관 관리</title>

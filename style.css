@@ -333,6 +333,14 @@ section[id]{scroll-margin-top:92px}
 .card--wide .card__body h3{font-size:clamp(20px,2.2vw,24px)}
 .card__art{flex:none;width:clamp(180px,26vw,300px);opacity:.95}
 .card__art svg{width:100%;height:auto;display:block}
+.card--egg .card__body p{font-size:14.5px;color:var(--muted);line-height:1.7}
+.card__link{
+  margin-top:4px;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;
+  font-size:13px;font-weight:700;color:var(--red);padding-bottom:2px;
+  border-bottom:1px solid rgba(181,18,0,.28);
+}
+.card__link span{transition:transform .25s var(--ease)}
+.card__link:hover span{transform:translateX(3px)}
 
 /* ---------- WHY ---------- */
 .why{
