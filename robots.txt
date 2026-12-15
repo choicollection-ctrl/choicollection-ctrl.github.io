@@ -1,4 +1,8 @@
+# 월성유통 — 검색 로봇·AI 크롤러 모두 허용
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /posts/
 
 Sitemap: https://choicollection-ctrl.github.io/sitemap.xml
