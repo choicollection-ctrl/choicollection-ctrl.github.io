@@ -668,6 +668,9 @@ section[id]{scroll-margin-top:92px}
    ========================================================= */
 .archive{background:var(--paper);padding-block:clamp(40px,5vw,64px) clamp(56px,7vw,92px)}
 .post-grid{display:grid;gap:clamp(20px,2.4vw,30px);grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+@media (min-width:941px){
+  .post-grid:has(> .post-card:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 .post-card{
   display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
   border-radius:calc(var(--radius) + 4px);overflow:hidden;box-shadow:var(--shadow-sm);
