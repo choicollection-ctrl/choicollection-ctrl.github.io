@@ -6,3 +6,5 @@ Allow: /llms-full.txt
 Allow: /posts/
 
 Sitemap: https://choicollection-ctrl.github.io/sitemap.xml
+
+#DaumWebMasterTool:76d3ac8f9b8c7807b4badd6b51c3694f8620ca0ff0baaf5db752a830b48933cc:q1NETlRFWibVKaVco+1Bow==
