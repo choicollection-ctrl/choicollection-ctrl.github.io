@@ -44,6 +44,7 @@
 
 ### 홈페이지 칼럼
 
+- [업소용 닭다리살(국내산·브라질산)과 닭가슴살, 부위별 수율·해동 감량·원가 계산 가이드](https://choicollection-ctrl.github.io/posts/2026-12-16-chicken-thigh-breast-yield-guide.html) (2026-12-16)
 - [계란 도매, 등급(2XL·XL·L·M·S)과 한 판·박스 발주, 식당 보관 관리](https://choicollection-ctrl.github.io/posts/2026-12-15-egg-wholesale-guide.html) (2026-12-15)
 - [닭발·무뼈닭발·근위·염통·닭목살, 업소용 닭 부산물 규격과 손질·보관 관리](https://choicollection-ctrl.github.io/posts/2026-12-14-chicken-byproducts-wholesale.html) (2026-12-14)
 - [오리로스·훈제오리·오리주물럭, 업소용 오리 고르는 기준과 겨울철 냉장·해동 관리](https://choicollection-ctrl.github.io/posts/2026-12-13-duck-wholesale-guide.html) (2026-12-13)

@@ -614,6 +614,10 @@ section[id]{scroll-margin-top:92px}
   display:grid;gap:clamp(18px,2.2vw,26px);
   grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
 }
+/* 카드가 정확히 4장이면 데스크톱에서 2×2로 정렬해 마지막 한 장만 남는 줄을 막는다 */
+@media (min-width:941px){
+  .news__grid:has(> .news__card:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 .news__card{
   display:flex;flex-direction:column;
   background:#fff;border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);

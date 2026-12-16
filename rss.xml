@@ -8,7 +8,7 @@
     <copyright>© 2026 (주)월성유통</copyright>
     <managingEditor>010-5574-5908</managingEditor>
     <webMaster>010-5574-5908</webMaster>
-    <lastBuildDate>Tue, 15 Dec 2026 10:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:40:00 +0900</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
     <generator>월성유통 홈페이지</generator>
     <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,15 @@
       <width>1200</width>
       <height>630</height>
     </image>
+
+    <item>
+      <title>업소용 닭다리살(국내산·브라질산)과 닭가슴살, 부위별 수율·해동 감량·원가 계산 가이드</title>
+      <link>https://choicollection-ctrl.github.io/posts/2026-12-16-chicken-thigh-breast-yield-guide.html</link>
+      <guid isPermaLink="true">https://choicollection-ctrl.github.io/posts/2026-12-16-chicken-thigh-breast-yield-guide.html</guid>
+      <pubDate>Wed, 16 Dec 2026 10:40:00 +0900</pubDate>
+      <category>닭정육 원가 가이드</category>
+      <description>같은 1kg이라도 해동·조리 후 접시에 오르는 양은 다릅니다. 닭다리살과 닭가슴살의 지방·수분 차이, 국내산 냉장과 브라질산 냉동(2kg×6팩) 규격, 해동 감량과 가열 감량 연구 기준, 접시당 원가 계산 4단계를 예시 가정과 함께 정리했습니다.</description>
+    </item>
 
     <item>
       <title>계란 도매, 등급(2XL·XL·L·M·S)과 한 판·박스 발주, 식당 보관 관리</title>
