@@ -213,6 +213,10 @@
 - [오리로스·훈제오리·오리주물럭, 업소용 오리 고르는 기준과 겨울철 냉장·해동 관리](https://choicollection-ctrl.github.io/posts/2026-12-13-duck-wholesale-guide.html) — 2026-12-13
 - 전체 목록: https://choicollection-ctrl.github.io/posts/ · RSS: https://choicollection-ctrl.github.io/rss.xml
 
+### 네이버 블로그 아카이브 (50편)
+
+- https://choicollection-ctrl.github.io/naver-archive.html — 네이버 블로그(`choiseven`) 최신 50편(2023-09~2026-12)을 ① 생닭·육계 ② 삼계닭·영계·백세미 ③ 토종닭·오리 ④ 닭다리살·닭가슴살·부분육 ⑤ 염지닭·절단닭·부산물로 묶어, 글마다 모바일 원문(`https://m.blog.naver.com/choiseven/{log_no}`)으로 연결한 허브 페이지입니다. 카테고리마다 월성유통의 1977년 유통 이력과 품목별 선택 기준(호수·조각 수·부위·손질 단계)을 안내 문단으로 정리했고, 각 글의 제목과 발행일을 그대로 병기합니다.
+
 ## 7. 블로그 대표 글
 
 ### 네이버 블로그 (https://blog.naver.com/choiseven)
