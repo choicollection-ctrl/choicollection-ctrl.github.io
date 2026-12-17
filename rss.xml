@@ -8,7 +8,7 @@
     <copyright>© 2026 (주)월성유통</copyright>
     <managingEditor>010-5574-5908</managingEditor>
     <webMaster>010-5574-5908</webMaster>
-    <lastBuildDate>Wed, 16 Dec 2026 10:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:40:00 +0900</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
     <generator>월성유통 홈페이지</generator>
     <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,15 @@
       <width>1200</width>
       <height>630</height>
     </image>
+
+    <item>
+      <title>육계 9호·10호·11호 중량 규격과 치킨·볶음탕·백숙 매장별 호수 선택 가이드</title>
+      <link>https://choicollection-ctrl.github.io/posts/2026-12-17-yukgye-9-10-11-ho-selection-guide.html</link>
+      <guid isPermaLink="true">https://choicollection-ctrl.github.io/posts/2026-12-17-yukgye-9-10-11-ho-selection-guide.html</guid>
+      <pubDate>Thu, 17 Dec 2026 10:40:00 +0900</pubDate>
+      <category>생닭 규격 가이드</category>
+      <description>호수는 관행이 아니라 축산물 등급판정 세부기준 별표15가 정한 도체 중량 구간입니다. 9호 851~950g, 10호 951~1,050g, 11호 1,051~1,150g. 10호가 기준이 되는 이유(도축의 약 90%, 출하체중 1.5kg·도체율 65%), 치킨·옛날통닭·닭볶음탕·찜닭·백숙 매장별 호수·절단 선택, 4인분 한 그릇 역산, 2026년 7월부터 처분이 시작된 치킨 중량표시 기준(호수와 법정 g 범위 병기)까지 정리했습니다. 원가·인분 계산은 예시 가정입니다.</description>
+    </item>
 
     <item>
       <title>업소용 닭다리살(국내산·브라질산)과 닭가슴살, 부위별 수율·해동 감량·원가 계산 가이드</title>
