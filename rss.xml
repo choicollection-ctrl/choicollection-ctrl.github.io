@@ -8,7 +8,7 @@
     <copyright>© 2026 (주)월성유통</copyright>
     <managingEditor>010-5574-5908</managingEditor>
     <webMaster>010-5574-5908</webMaster>
-    <lastBuildDate>Thu, 17 Dec 2026 10:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:40:00 +0900</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
     <generator>월성유통 홈페이지</generator>
     <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,15 @@
       <width>1200</width>
       <height>630</height>
     </image>
+
+    <item>
+      <title>절단닭 8각·10각·12각·15각·17각, 조각 수별 메뉴 매칭과 업소 발주 가이드</title>
+      <link>https://choicollection-ctrl.github.io/posts/2026-12-18-jeoldan-chicken-cut-guide.html</link>
+      <guid isPermaLink="true">https://choicollection-ctrl.github.io/posts/2026-12-18-jeoldan-chicken-cut-guide.html</guid>
+      <pubDate>Fri, 18 Dec 2026 10:40:00 +0900</pubDate>
+      <category>절단닭 규격 가이드</category>
+      <description>각수는 한 마리를 몇 조각으로 나눴는지이고, 원가는 조각 하나의 무게에서 갈립니다. 10호 1,000g 기준 조각당 8각 125g·10각 100g·12각 83g·15각 67g·17각 59g(계산 예시). 8각의 관절 분할 구성, 10각·12각의 추가 분할, 닭볶음탕·안동찜닭·닭전골·후라이드·닭강정·급식 메뉴별 각수 매칭, 각수를 늘렸을 때의 득실, 조리 후 30% 안팎 감량, 발주서에 적을 여섯 줄을 정리했습니다.</description>
+    </item>
 
     <item>
       <title>육계 9호·10호·11호 중량 규격과 치킨·볶음탕·백숙 매장별 호수 선택 가이드</title>
