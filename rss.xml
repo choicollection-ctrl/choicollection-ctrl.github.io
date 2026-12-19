@@ -8,7 +8,7 @@
     <copyright>© 2026 (주)월성유통</copyright>
     <managingEditor>010-5574-5908</managingEditor>
     <webMaster>010-5574-5908</webMaster>
-    <lastBuildDate>Fri, 18 Dec 2026 10:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:40:00 +0900</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
     <generator>월성유통 홈페이지</generator>
     <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,15 @@
       <width>1200</width>
       <height>630</height>
     </image>
+
+    <item>
+      <title>삼계닭·영계닭·백세미 규격과 삼계탕·반계탕·영계백숙 매장 발주 가이드</title>
+      <link>https://choicollection-ctrl.github.io/posts/2026-12-19-samgye-baeksemi-guide.html</link>
+      <guid isPermaLink="true">https://choicollection-ctrl.github.io/posts/2026-12-19-samgye-baeksemi-guide.html</guid>
+      <pubDate>Sat, 19 Dec 2026 10:40:00 +0900</pubDate>
+      <category>삼계닭·백세미 규격 가이드</category>
+      <description>삼계닭 호수는 육계와 달리 10g 단위입니다. 45호 401~450g, 50호 451~500g, 55호 501~550g, 70호 651~750g(농촌진흥청 자료). 삼계닭·영계닭·백세미의 차이, 50호·55호 선택, 같은 호수 안 49g 편차, 삼계탕·반계탕·영계백숙·닭한마리·닭죽 메뉴별 매칭, 포장 수량(40~60호 25수·65~70호 20수·80~90호 15수), 발주서에 적을 여섯 줄을 정리했습니다. 그릇 원가·사용량은 계산 예시(가정)입니다.</description>
+    </item>
 
     <item>
       <title>절단닭 8각·10각·12각·15각·17각, 조각 수별 메뉴 매칭과 업소 발주 가이드</title>
