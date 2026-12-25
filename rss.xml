@@ -8,7 +8,7 @@
     <copyright>© 2026 (주)월성유통</copyright>
     <managingEditor>010-5574-5908</managingEditor>
     <webMaster>010-5574-5908</webMaster>
-    <lastBuildDate>Thu, 24 Dec 2026 10:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:45:00 +0900</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 11:26:00 +0900</pubDate>
     <generator>월성유통 홈페이지</generator>
     <atom:link href="https://choicollection-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,15 @@
       <width>1200</width>
       <height>630</height>
     </image>
+
+    <item>
+      <title>수도권 치킨 가격·닭고기 도매 단가 | 도매 2,860원 vs 가맹 공급 3,360원 — 22% 내린 닭값의 구조</title>
+      <link>https://choicollection-ctrl.github.io/posts/2026-12-25-chicken-price-wholesale-structure.html</link>
+      <guid isPermaLink="true">https://choicollection-ctrl.github.io/posts/2026-12-25-chicken-price-wholesale-structure.html</guid>
+      <pubDate>Fri, 25 Dec 2026 10:45:00 +0900</pubDate>
+      <category>치킨 가격·도매 단가</category>
+      <description>축산물품질평가원 12/7 기준 닭고기 평균 도매 2,860원/kg(전년 12월 3,684원, −22.4%), 산지 생계(대) 1,300원(−33.9%), 대리점 공급 2,774원, 프랜차이즈 공급 3,360원(염지·절단·포장비 제외), 마트 소매 5,062원, 소비자 치킨 한 마리 2만~2만 3,000원. 도매와 가맹 공급의 1kg당 500원(17.5%) 차이가 10호 한 마리 기준 하루 100마리면 월 130만 원으로 벌어지는 계산 예시(가정), 12/17 프랜차이즈용 도매 2,974원(평균 2,500원보다 19.0% 높음), 가맹점 원가 구조(식재료비 42.3%·영업이익 9.2%·육류 52.4%), 순살 추가금·순살 중량 차·차액가맹금 4,100만 원(9.5%) 통계, 12/23 육계협회 공장도 9~10호 3,000원과 1월 발주 변수까지 정리했습니다.</description>
+    </item>
 
     <item>
       <title>광명·김포 닭고기 도매 | 크리스마스·새해 연말 피크 발주 캘린더 — 12/25 주문 21.2%·12/31 15%↑</title>
