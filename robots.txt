@@ -8,3 +8,4 @@ Allow: /posts/
 Sitemap: https://wolseongfoods.co.kr/sitemap.xml
 
 #DaumWebMasterTool:76d3ac8f9b8c7807b4badd6b51c3694f8620ca0ff0baaf5db752a830b48933cc:q1NETlRFWibVKaVco+1Bow==
+#DaumWebMasterTool:95229a6e25a568931d9843e53eb558cbd8f548a34b1d57e32558cca7d1e05170:gD6Qq02aVyM6vn8lYCkg4g==
