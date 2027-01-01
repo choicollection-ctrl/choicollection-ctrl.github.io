@@ -1,6 +1,6 @@
 # 월성유통 홈페이지
 
-**공개 주소: https://choicollection-ctrl.github.io/**
+**공개 주소: https://wolseongfoods.co.kr/**
 
 1977년 광명에서 시작한 수도권 닭고기·계란 도매 업체 **월성유통**의 소개 페이지입니다.
 GitHub Pages로 `main` 브랜치 루트에서 그대로 배포되는 정적 사이트이며, 빌드 과정이 없습니다.
